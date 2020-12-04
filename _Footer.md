@@ -1,0 +1,1 @@
+![](https://github.com/sherstyukzp/PomodOK/blob/main/Resources/IMG_1473.png)
